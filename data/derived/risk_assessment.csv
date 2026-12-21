@@ -1,0 +1,31 @@
+mission_id,mission_type,battery_id,risk_score,risk_band,risk_wind,risk_battery_health,risk_gps,risk_distance,risk_altitude,compliance_pass,compliance_warn,compliance_fail,failed_checks
+M001,survey_grid,BAT-01,18.8,LOW,0.0,0.0,0.0,12.9,5.9,5,0,0,
+M002,orbit_inspection,BAT-02,19.6,LOW,0.0,4.4,0.0,10.5,4.7,5,0,0,
+M003,waypoint_corridor,BAT-03,54.0,HIGH,21.6,11.4,0.0,12.5,8.5,4,0,1,Wind <= 10 m/s
+M004,mapping_lawnmower,BAT-04,26.9,MODERATE,10.4,0.4,0.0,9.8,6.3,5,0,0,
+M005,hover_test,BAT-01,15.3,LOW,0.0,0.0,0.0,8.7,6.6,5,0,0,
+M006,survey_grid,BAT-02,35.4,MODERATE,11.8,4.4,0.0,11.9,7.3,5,0,0,
+M007,orbit_inspection,BAT-03,37.8,MODERATE,8.4,11.4,0.0,10.3,7.7,4,0,1,GPS satellites >= 9
+M008,waypoint_corridor,BAT-04,22.0,LOW,1.9,0.4,0.0,11.3,8.4,5,0,0,
+M009,mapping_lawnmower,BAT-01,18.4,LOW,0.0,0.0,0.0,11.4,7.0,5,0,0,
+M010,hover_test,BAT-02,25.1,MODERATE,5.3,4.4,0.0,10.5,4.9,5,0,0,
+M011,survey_grid,BAT-03,29.5,MODERATE,0.0,11.4,0.0,11.2,6.9,5,0,0,
+M012,orbit_inspection,BAT-04,15.5,LOW,1.3,0.4,0.0,7.9,5.9,5,0,0,
+M013,waypoint_corridor,BAT-01,18.0,LOW,0.0,0.0,0.0,9.8,8.2,5,0,0,
+M014,mapping_lawnmower,BAT-02,37.1,MODERATE,13.9,4.4,0.0,15.0,3.8,4,0,1,VLOS radius 500 m (project threshold)
+M015,hover_test,BAT-03,25.8,MODERATE,0.0,11.4,0.0,7.7,6.7,5,0,0,
+M016,survey_grid,BAT-04,27.1,MODERATE,8.1,0.4,0.0,10.2,8.4,5,0,0,
+M017,orbit_inspection,BAT-01,19.1,LOW,0.0,0.0,0.0,13.0,6.1,5,0,0,
+M018,waypoint_corridor,BAT-02,38.1,MODERATE,12.0,4.4,0.0,11.7,10.0,4,1,0,
+M019,mapping_lawnmower,BAT-03,25.1,MODERATE,0.8,11.4,0.0,9.1,3.8,5,0,0,
+M020,hover_test,BAT-04,14.1,LOW,1.2,0.4,0.0,7.4,5.1,5,0,0,
+M021,survey_grid,BAT-01,20.6,LOW,3.4,0.0,0.0,11.8,5.4,5,0,0,
+M022,orbit_inspection,BAT-02,20.5,LOW,1.7,4.4,0.0,7.9,6.5,4,0,1,Battery reserve 30% at landing
+M023,waypoint_corridor,BAT-03,27.4,MODERATE,0.0,11.4,0.0,11.8,4.2,5,0,0,
+M024,mapping_lawnmower,BAT-04,18.6,LOW,0.0,0.4,0.0,12.2,6.0,5,0,0,
+M025,hover_test,BAT-01,20.1,LOW,0.0,0.0,0.0,13.6,6.5,5,0,0,
+M026,survey_grid,BAT-02,40.3,MODERATE,17.7,4.4,0.0,13.1,5.1,3,1,1,Wind <= 10 m/s
+M027,orbit_inspection,BAT-03,29.3,MODERATE,0.0,11.4,0.0,11.4,6.5,5,0,0,
+M028,waypoint_corridor,BAT-04,20.6,LOW,6.0,0.4,0.0,9.0,5.2,5,0,0,
+M029,mapping_lawnmower,BAT-01,15.5,LOW,0.0,0.0,0.0,7.6,7.9,5,0,0,
+M030,hover_test,BAT-02,22.4,LOW,0.7,4.4,0.0,12.3,5.0,5,0,0,

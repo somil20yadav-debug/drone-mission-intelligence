@@ -1,0 +1,5 @@
+battery_id,cycles_at_start,usable_capacity_mah,health_pct,missions_flown,telemetry_seconds,avg_current_a,avg_c_rate,avg_sag_v,max_sag_v,min_voltage_v,equivalent_full_cycles_in_dataset,health_flag
+BAT-01,42,7731,96.6,8,6144,14.19,1.77,0.639,0.935,14.53,3.03,GOOD
+BAT-02,118,7245,90.6,8,7121,15.65,1.96,1.076,2.045,12.41,3.87,WATCH
+BAT-03,205,6688,83.6,7,4458,15.11,1.89,1.435,2.298,13.71,2.34,RETIRE_SOON
+BAT-04,67,7571,94.6,7,4383,15.32,1.92,0.797,1.09,14.52,2.33,GOOD

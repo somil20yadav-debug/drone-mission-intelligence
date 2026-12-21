@@ -1,0 +1,57 @@
+// Drone Mission Intelligence — DAX measures
+// Power BI mein Modeling > New measure se ek-ek karke paste karo.
+// Table naam data-model.md wale hain. Data synthetic sample hai (seed 42).
+
+Total Missions =
+COUNTROWS ( MissionSummary )
+
+Total Flight Minutes =
+SUM ( MissionSummary[duration_min] )
+
+Total Distance Km =
+DIVIDE ( SUM ( MissionSummary[distance_flown_m] ), 1000 )
+
+Avg Drain Pct Per Min =
+AVERAGE ( MissionSummary[drain_pct_per_min] )
+
+Avg Efficiency M Per Pct =
+AVERAGE ( MissionSummary[efficiency_m_per_battery_pct] )
+
+Missions Above 120m =
+CALCULATE (
+    COUNTROWS ( MissionSummary ),
+    MissionSummary[max_altitude_m] > 120
+)
+
+Missions Beyond 500m =
+CALCULATE (
+    COUNTROWS ( MissionSummary ),
+    MissionSummary[max_distance_home_m] > 500
+)
+
+Missions Below Reserve =
+CALCULATE (
+    COUNTROWS ( MissionSummary ),
+    MissionSummary[battery_end_pct] < 30
+)
+
+Compliance Fails =
+SUM ( RiskAssessment[compliance_fail] )
+
+Avg Risk Score =
+AVERAGE ( RiskAssessment[risk_score] )
+
+High Risk Missions =
+CALCULATE (
+    COUNTROWS ( RiskAssessment ),
+    RiskAssessment[risk_band] IN { "HIGH", "NO-GO" }
+)
+
+Avg Battery Health Pct =
+AVERAGE ( BatteryHealth[health_pct] )
+
+Worst Pack Sag V =
+MAX ( BatteryHealth[avg_sag_v] )
+
+Avg Wind Ms =
+AVERAGE ( MissionSummary[avg_wind_ms] )

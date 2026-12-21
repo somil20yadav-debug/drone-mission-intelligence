@@ -1,0 +1,5 @@
+battery_id,cycles_at_start,internal_resistance_ohm,nameplate_capacity_mah,usable_capacity_mah,cells,chemistry
+BAT-01,42,0.045,8000,7731,4,LiPo
+BAT-02,118,0.068,8000,7245,4,LiPo
+BAT-03,205,0.095,8000,6688,4,LiPo
+BAT-04,67,0.052,8000,7571,4,LiPo
